@@ -4,14 +4,12 @@ from sklearn.linear_model import LinearRegression
 from sklearn.preprocessing import PolynomialFeatures
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_squared_error, r2_score
-from google.colab import drive
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-drive.mount('/content/drive')
 
-df = pd.read_csv('/content/drive/MyDrive/ig_data.csv')
-df2 = pd.read_csv('/content/drive/MyDrive/subigdata.csv')
+df = pd.read_csv('ig_data.csv')
+df2 = pd.read_csv('subigdata.csv')
 print(df)
 
 x1 = np.log(df2['views'].values.reshape(-1, 1)) # Reshape x1 to be 2D
